@@ -64,60 +64,60 @@ The global mobile field operations, low-code internal app, and operational intel
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform powering backend operational intelligence, webhook triggers, and mobile alert/approval pipelines across 400+ integrations.
 
-- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres development platform providing real-time subscriptions, PostGIS geospatial storage, auth, and edge functions for mobile operations apps.
 
-- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy/stargazers)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy/stargazers)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   Open-source Flutter mobile and desktop workspace combining databases, kanban boards, and AI notes for team operations.
 
-- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub_Stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
   Open-source low-code framework with mobile layout viewports, drag-and-drop widgets, built-in ToolJet Database, and 60+ enterprise data connectors.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Apache-2.0 open-source low-code platform for building mobile-responsive internal operational dashboards, CRUD apps, and AI workflows over SQL and REST APIs.
 
-- **[Directus](https://github.com/Directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/Directus/directus?style=social&color=white)](https://github.com/Directus/directus/stargazers)  
+- **[Directus](https://github.com/Directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/Directus/directus?style=social&color=white)](https://github.com/Directus/directus/stargazers)  
   Open-source headless data platform and mobile-friendly admin app wrapping any SQL database with instant REST/GraphQL APIs, geospatial maps, and workflow automation.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Self-hosted open-source low-code platform for creating mobile-friendly internal apps, forms, approval workflows, and SQL/REST admin panels.
 
-- **[NocoBase](https://github.com/nocobase/nocobase)** [![GitHub stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
+- **[NocoBase](https://github.com/nocobase/nocobase)** [![GitHub_Stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
   Extensibility-first open-source no-code/low-code platform featuring a dedicated mobile client UI builder, plugin architecture, and multi-database support.
 
-- **[QField](https://github.com/opengisch/QField)** [![GitHub stars](https://img.shields.io/github/stars/opengisch/QField?style=social&color=white)](https://github.com/opengisch/QField/stargazers)  
+- **[QField](https://github.com/opengisch/QField)** [![GitHub_Stars](https://img.shields.io/github/stars/opengisch/QField?style=social&color=white)](https://github.com/opengisch/QField/stargazers)  
   Leading open-source mobile GIS field data collection app built on QGIS for Android, iOS, and Windows with offline vector/raster maps, smart forms, and external RTK GPS support.
 
-- **[ODK Collect (Open Data Kit)](https://github.com/getodk/collect)** [![GitHub stars](https://img.shields.io/github/stars/getodk/collect?style=social&color=white)](https://github.com/getodk/collect/stargazers)  
+- **[ODK Collect (Open Data Kit)](https://github.com/getodk/collect)** [![GitHub_Stars](https://img.shields.io/github/stars/getodk/collect?style=social&color=white)](https://github.com/getodk/collect/stargazers)  
   Industry-standard open-source Android data collection app replacing paper forms with offline XLSForm surveys, GPS polygons, photos, barcodes, and ODK Central sync.
 
-- **[Mergin Maps (Input)](https://github.com/MerginMaps/mobile)** [![GitHub stars](https://img.shields.io/github/stars/MerginMaps/mobile?style=social&color=white)](https://github.com/MerginMaps/mobile/stargazers)  
+- **[Mergin Maps (Input)](https://github.com/MerginMaps/mobile)** [![GitHub_Stars](https://img.shields.io/github/stars/MerginMaps/mobile?style=social&color=white)](https://github.com/MerginMaps/mobile/stargazers)  
   Open-source Flutter mobile GIS and field survey app tightly integrated with QGIS featuring one-tap two-way git-like geospatial diffing and offline sync.
 
-- **[ComposeFlow](https://github.com/ComposeFlow/ComposeFlow)** [![GitHub stars](https://img.shields.io/github/stars/ComposeFlow/ComposeFlow?style=social&color=white)](https://github.com/ComposeFlow/ComposeFlow/stargazers)  
+- **[ComposeFlow](https://github.com/ComposeFlow/ComposeFlow)** [![GitHub_Stars](https://img.shields.io/github/stars/ComposeFlow/ComposeFlow?style=social&color=white)](https://github.com/ComposeFlow/ComposeFlow/stargazers)  
   Open-source AI-first visual drag-and-drop app builder generating clean, runnable Kotlin Compose Multiplatform code for Android, iOS, and Desktop.
 
-- **[Google Ground (`google/ground-android`)](https://github.com/google/ground-android)** [![GitHub stars](https://img.shields.io/github/stars/google/ground-android?style=social&color=white)](https://github.com/google/ground-android/stargazers)  
+- **[Google Ground (`google/ground-android`)](https://github.com/google/ground-android)** [![GitHub_Stars](https://img.shields.io/github/stars/google/ground-android?style=social&color=white)](https://github.com/google/ground-android/stargazers)  
   Apache-2.0 map-first offline Android data collection app and web platform engineered for conservationists, field researchers, and community surveys.
 
-- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com/kobotoolbox/kpi)** [![GitHub stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
+- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com/kobotoolbox/kpi)** [![GitHub_Stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
   Open-source humanitarian and field research data collection suite offering offline Android forms (KoboCollect), Enketo mobile web forms, and self-hosted analytics dashboards.
 
-- **[NextGIS Mobile](https://github.com/nextgis/android_gisapp)** [![GitHub stars](https://img.shields.io/github/stars/nextgis/android_gisapp?style=social&color=white)](https://github.com/nextgis/android_gisapp/stargazers)  
+- **[NextGIS Mobile](https://github.com/nextgis/android_gisapp)** [![GitHub_Stars](https://img.shields.io/github/stars/nextgis/android_gisapp?style=social&color=white)](https://github.com/nextgis/android_gisapp/stargazers)  
   GPL-3.0 open-source mobile GIS application for Android supporting offline GeoTIFF/vector layers, GPS track recording, and real-time NextGIS Web synchronization.
 
-- **[OpenInspection App](https://github.com/InspectorHub/OpenInspection-App)** [![GitHub stars](https://img.shields.io/github/stars/InspectorHub/OpenInspection-App?style=social&color=white)](https://github.com/InspectorHub/OpenInspection-App/stargazers)  
+- **[OpenInspection App](https://github.com/InspectorHub/OpenInspection-App)** [![GitHub_Stars](https://img.shields.io/github/stars/InspectorHub/OpenInspection-App?style=social&color=white)](https://github.com/InspectorHub/OpenInspection-App/stargazers)  
   AGPL-3.0 offline-first native mobile inspection client built with React 19, TypeScript, and Capacitor 8 for field audits and OpenAPI contract sync.
 
-- **[BC Gov Field Inspection App](https://github.com/bcgov/field-inspection-app-android)** [![GitHub stars](https://img.shields.io/github/stars/bcgov/field-inspection-app-android?style=social&color=white)](https://github.com/bcgov/field-inspection-app-android/stargazers)  
+- **[BC Gov Field Inspection App](https://github.com/bcgov/field-inspection-app-android)** [![GitHub_Stars](https://img.shields.io/github/stars/bcgov/field-inspection-app-android?style=social&color=white)](https://github.com/bcgov/field-inspection-app-android/stargazers)  
   Open-source Android field inspection application developed by the Government of British Columbia for environmental and regulatory site audits.
 
-- **[FieldMApp](https://github.com/fieldmapp/Mobile-Data-Collection)** [![GitHub stars](https://img.shields.io/github/stars/fieldmapp/Mobile-Data-Collection?style=social&color=white)](https://github.com/fieldmapp/Mobile-Data-Collection/stargazers)  
+- **[FieldMApp](https://github.com/fieldmapp/Mobile-Data-Collection)** [![GitHub_Stars](https://img.shields.io/github/stars/fieldmapp/Mobile-Data-Collection?style=social&color=white)](https://github.com/fieldmapp/Mobile-Data-Collection/stargazers)  
   Modular open-source mobile data collection platform designed for agricultural digitalization, open geospatial data access, and offline field surveys.
 
 **Frameworks for building custom systems**: Combine **QField / ODK Collect** (for geospatial and form capture) with **Appsmith / NocoBase** (for internal operational apps), **PostGIS + GeoServer**, and **PowerSync / Capacitor** for a complete, offline-resilient mobile operations intelligence stack.
